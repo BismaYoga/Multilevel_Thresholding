@@ -1,0 +1,18 @@
+# Datasets & large archives
+dataset/
+*.zip
+*.tar.gz
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environments & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
