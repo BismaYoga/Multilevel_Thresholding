@@ -1,5 +1,4 @@
-# Datasets & large archives
-dataset/
+# Large archives
 *.zip
 *.tar.gz
 
